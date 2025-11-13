@@ -1,0 +1,55 @@
+{
+  "heroes": [
+    {
+      "id": "a79c3543-1a2e-4c50-946b-5557a8abe7bc",
+      "name": "Микола",
+      "description": "fwfaf",
+      "element": "earth"
+    },
+    {
+      "id": "0bf7c6ca-8dca-4cfb-870b-a168993f9df8",
+      "name": "Микола",
+      "description": "fff",
+      "element": "wind"
+    },
+    {
+      "id": "742e3c56-9450-4573-80a8-68f64e8bbcb4",
+      "name": "Mykolay Vylku",
+      "description": "esgsges",
+      "element": "water"
+    },
+    {
+      "id": "e5437bd5-aa06-4d9c-9e84-e610cd23bd03",
+      "name": "Mykolay Vylku",
+      "description": "wfwfw",
+      "element": "water"
+    }
+  ],
+  "filters": [
+    {
+      "name": "all",
+      "label": "Все",
+      "className": "btn-outline-dark"
+    },
+    {
+      "name": "fire",
+      "label": "Огонь",
+      "className": "btn-danger"
+    },
+    {
+      "name": "water",
+      "label": "Вода",
+      "className": "btn-primary"
+    },
+    {
+      "name": "wind",
+      "label": "Ветер",
+      "className": "btn-success"
+    },
+    {
+      "name": "earth",
+      "label": "Земля",
+      "className": "btn-secondary"
+    }
+  ]
+}
